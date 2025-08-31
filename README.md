@@ -2,6 +2,11 @@
 
 A simple desktop app (Tkinter) that takes an input image, generates a photorealistic figure image using Google GenAI, and then creates a short video from that image using Veo. Outputs (generated image and video) are saved in a user-specified project folder.
 
+### Image
+![Image](./Example/generated_image.png)
+### Video
+![Gen_Video](./Example/generated_video.gif)
+
 ## Features
 - GUI built with Tkinter (no browser needed)
 - Choose an input image file
@@ -72,9 +77,3 @@ python app.py
 
 ## Disclaimer
 This software calls third-party AI services. Review the respective Terms of Service and pricing before use.
-
-## ExamplesetOutput
-### Image
-![Image](./Example/generated_image.png)
-### Video
-![Gen_Video](./Example/generated_video.gif)
