@@ -1,0 +1,11 @@
+# Core runtime dependencies for Make Me 3D
+# Use a reasonably current Python (3.10+ recommended)
+
+# Google GenAI SDK (official)
+google-genai>=0.3.0
+
+# Imaging
+Pillow>=10.3.0
+
+# Optional: load GOOGLE_API_KEY from a local .env file during development
+python-dotenv>=1.0.1
