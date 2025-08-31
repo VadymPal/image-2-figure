@@ -1,0 +1,47 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test/Type caches
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment files (secrets)
+.env
+.env.*
+
+# IDE/Editor
+.idea/
+.vscode/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Generated app outputs (images/videos) in any subfolder
+*/generated_image.*
+*/generated_video.mp4
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
