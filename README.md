@@ -70,8 +70,11 @@ python app.py
 - 400 INVALID_ARGUMENT about image bytes/mime type: the repository already encodes the image with bytes and mime type for Veo; verify your input file path exists and is readable.
 - Tkinter not found on Linux: install your distro package (e.g., `sudo apt-get install python3-tk`).
 
-## License
-Specify your preferred license here (e.g., MIT). If you intend to open-source the project, add a `LICENSE` file accordingly.
-
 ## Disclaimer
 This software calls third-party AI services. Review the respective Terms of Service and pricing before use.
+
+## ExamplesetOutput
+### Image
+![Image](./Example/generated_image.png)
+### Video
+![Gen_Video](./Example/generated_video.gif)
